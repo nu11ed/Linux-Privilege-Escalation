@@ -1,5 +1,9 @@
 # Linux-Privilege-Escalation
 
+## Disclaimer
+For educational purposes only. Conducted in an isolated, authorized lab.
+Do not test systems you do not own or have explicit written permission to test.
+
 <h1>Overview</h1>
 
 <p>This project documents the identification and exploitation of a misconfigured sudoers file on a Linux system, followed by a defensive analysis of how to remediate the vulnerability. Starting as a low-privilege user, full root access was achieved using a GTFOBins technique.</p>
