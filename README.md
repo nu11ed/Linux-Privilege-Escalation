@@ -23,7 +23,7 @@ The first step after gaining initial access is to check what the current user ca
 
 <p>The find binary supports an -exec flag that runs an arbitrary command for each result. When find is allowed to run as root via sudo, any command passed to -exec also runs as root — including spawning a shell. The -quit flag exits after the first match, giving a clean shell immediately. The same technique applies to less and nano, which were also misconfigured in this environment:</p>
 
-<h1>The Way You Can Fix This Exploit</h1>
+<h1>Remediation</h1>
 
 <p>Fix 1: Remove NOPASSWD</p>
 Require a password for any sudo command 
