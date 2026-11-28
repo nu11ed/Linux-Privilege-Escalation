@@ -8,14 +8,14 @@ Do not test systems you do not own or have explicit written permission to test.
 
 <p>This project documents the identification and exploitation of a misconfigured sudoers file on a Linux system, followed by a defensive analysis of how to remediate the vulnerability. Starting as a low-privilege user, full root access was achieved using a GTFOBins technique.</p>
 
-<h1>Methodolgy</h1>
+<h1>Methodology</h1>
 
 <p>1. Enumeration</p>
 The first step after gaining initial access is to check what the current user can run with elevated privileges. We can see three binaries, which are find, less, and nano. They are permitted to run as root without a password. All three are known GTFObin vectors. 
 
 <h2>Exploitation</h2>
 
-<p> Using the find gtfobins technique to spawn a root shell via its -exec flag. Now we have R00T access. </p>
+<p> Using the find gtfobins technique to spawn a root shell via its -exec flag. Now we have root access. </p>
 <img width="984" height="378" alt="2" src="https://github.com/user-attachments/assets/04b8d2be-7ef3-452d-b0d6-47c4ec2fe46f" />
 <img width="1270" height="315" alt="1" src="https://github.com/user-attachments/assets/0d195c25-1f79-4744-9522-8f637531f9e7" />
 
